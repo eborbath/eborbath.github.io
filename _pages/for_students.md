@@ -50,6 +50,41 @@ Interested in having me supervise your BA or MA thesis?
 
 ---
 
+## Using Generative AI in Your Research and Writing
+
+I encourage you to familiarize yourself with generative AI tools based on both closed models (such as those behind ChatGPT and Claude) and open models, and to learn how to use them critically and responsibly. These tools can help you throughout the research process. One of the aims of writing a term paper or thesis is to develop your ability to conduct independent research.
+
+Writing is an integral part of thinking. Often, it is only when you try to put an argument into words that you discover its weaknesses or realize that you have not fully understood something. This is an essential part of the learning process.
+
+**What I encourage you to do**
+
+- Discuss research ideas, explore alternative explanations and ask for counterarguments to your own claims.
+- Ask for feedback on the clarity, consistency and structure of your writing.
+- Use AI to understand unfamiliar concepts, theories and statistical methods.
+- Seek assistance with programming, debugging and data visualization.
+- Improve the grammar, readability and style of texts you have written yourself.
+
+**What I expect you to do independently**
+
+- Develop your research question, theoretical argument and hypotheses. Write your own first draft before asking AI for feedback.
+- Read the literature you cite. AI-generated summaries cannot substitute for engaging with the original research.
+- Make and justify your methodological decisions, including case selection, operationalization, model specification and the treatment of missing data.
+- Interpret your findings, assess their limitations and draw your own conclusions.
+
+**A few additional principles**
+
+- **Understand your code.** If you use AI to generate code, test it and make sure you understand what it does. Code that runs without errors can still produce misleading results.
+- **AI as a research method.** If you use AI in your analysis, document your procedure and validate the results. For example, if you classify political texts or code protest events, compare the AI’s results with an independently hand-coded sample.
+- **Verify everything.** You are responsible for every claim, reference, quotation, figure and result in your paper.
+- **Protect confidential information.** Do not upload personal data, interview transcripts, restricted datasets or copyrighted course materials to cloud-based AI services without explicit permission.
+- **Be transparent.** Agree with me in advance on how you plan to use AI. Follow the [IPW guidelines](https://backend.ipw.uni-heidelberg.de/de/dokumente/ki-richtlinien/download) and document your use of AI in an appendix as specified in the [declaration of originality and AI use][ipw-declaration].
+
+When sending me an exposé or a draft, please do not feel obliged to polish it with AI beforehand. An unfinished argument or an awkward paragraph often helps me identify where you need support.
+
+**A useful rule of thumb.** You should be able to explain and defend every argument, methodological decision and empirical finding in your paper in a conversation with me, without relying on AI.
+
+---
+
 ## Formatting of Term Papers / MA / BA Theses
 
 - **Title page:** include the paper title, course name, semester, your name, student ID, department/institution, and email address.
@@ -67,7 +102,9 @@ Interested in having me supervise your BA or MA thesis?
 - **Citations & footnotes:** mark all non-original arguments or borrowed ideas with citations, ideally using the Chicago citation style. I recommend using a reference manager such as Zotero (see below).
 - **Bibliography / References:** at the end, list all sources cited in alphabetical order. Do not include works not cited in the text.
 - **Appendices:** appendices (if needed) do not count toward the main text length; label them clearly (Appendix A, Appendix B, etc.).
-- **Declaration of originality:** include a short statement (on the title page or at the end) confirming that you have written the paper independently and used only the stated sources.
+- **Declaration of originality and AI use.** Please include the completed [IPW declaration][ipw-declaration]. If you used AI, list the tools in a separate appendix and describe how, for what purpose and in which sections you used them.
+
+[ipw-declaration]: https://backend.ipw.uni-heidelberg.de/de/dokumente/eigenstaendigkeits-und-ki-erklaerung/download
 
 ---
 

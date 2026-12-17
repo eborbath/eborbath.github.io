@@ -51,6 +51,41 @@ Interessiert an einer Betreuung Ihrer BA- oder MA-Arbeit?
 
 ---
 
+## Generative KI beim Forschen und Schreiben
+
+Ich möchte Sie ermutigen, sich mit generativen KI-Tools auf Basis geschlossener Modelle (wie bei ChatGPT und Claude) ebenso wie mit solchen auf Basis offener Modelle vertraut zu machen und zu lernen, kritisch und verantwortungsvoll mit ihnen umzugehen. Diese Tools können Sie im gesamten Forschungsprozess unterstützen. Eines der Ziele einer Haus- oder Abschlussarbeit ist es, dass Sie lernen, eigenständig zu forschen.
+
+Schreiben ist Teil des Denkens. Oft merken Sie erst beim Formulieren, wo Ihre Argumentation noch Schwächen hat oder was Sie selbst noch nicht ganz verstanden haben. Das ist ein wichtiger Teil des Lernprozesses.
+
+**Wozu ich Sie ermutigen möchte**
+
+- Diskutieren Sie Ihre Forschungsideen mit der KI, gehen Sie alternativen Erklärungen nach und fragen Sie nach Gegenargumenten zu Ihren Thesen.
+- Bitten Sie um Rückmeldung zur Verständlichkeit, Schlüssigkeit und Struktur Ihres Textes.
+- Lassen Sie sich unbekannte Konzepte, Theorien und statistische Methoden erklären.
+- Holen Sie sich Unterstützung beim Programmieren, bei der Fehlersuche im Code und bei der Visualisierung von Daten.
+- Nutzen Sie KI, um Grammatik, Lesbarkeit und Stil Ihrer selbst verfassten Texte zu verbessern.
+
+**Was ich von Ihnen als Eigenleistung erwarte**
+
+- Entwickeln Sie Ihre Forschungsfrage, Ihre theoretische Argumentation und Ihre Hypothesen selbst. Schreiben Sie die erste Fassung Ihres Textes, bevor Sie die KI um Rückmeldung bitten.
+- Lesen Sie die Literatur, die Sie zitieren. KI-generierte Zusammenfassungen ersetzen die Auseinandersetzung mit den Originaltexten nicht.
+- Treffen und begründen Sie Ihre methodischen Entscheidungen selbst. Dazu gehören die Fallauswahl, die Operationalisierung, die Modellspezifikation und der Umgang mit fehlenden Werten.
+- Interpretieren Sie Ihre Ergebnisse, diskutieren Sie die Grenzen ihrer Aussagekraft und ziehen Sie Ihre eigenen Schlussfolgerungen.
+
+**Einige weitere Grundsätze**
+
+- **Verstehen Sie Ihren Code.** Wenn Sie Code mit KI generieren, testen Sie ihn und vergewissern Sie sich, dass Sie verstehen, was er tut. Auch Code, der ohne Fehlermeldung läuft, kann zu irreführenden Ergebnissen führen.
+- **KI als Forschungsmethode.** Wenn Sie KI für Ihre Analyse einsetzen, dokumentieren Sie Ihr Vorgehen und validieren Sie die Ergebnisse. Wenn Sie etwa politische Texte klassifizieren oder Protestereignisse kodieren, vergleichen Sie die Ergebnisse der KI mit einer unabhängig von Hand kodierten Stichprobe.
+- **Überprüfen Sie alle Angaben.** Sie sind für jede Aussage, jede Quellenangabe, jedes Zitat, jede Abbildung und jedes Ergebnis in Ihrer Arbeit verantwortlich.
+- **Schützen Sie vertrauliche Informationen.** Laden Sie ohne ausdrückliche Erlaubnis keine personenbezogenen Daten, Interviewtranskripte, zugangsbeschränkten Datensätze oder urheberrechtlich geschützten Kursmaterialien in cloudbasierte KI-Dienste hoch.
+- **Legen Sie Ihre KI-Nutzung offen.** Sprechen Sie vorab mit mir ab, wie Sie KI einsetzen möchten. Beachten Sie die [KI-Richtlinien des IPW](https://backend.ipw.uni-heidelberg.de/de/dokumente/ki-richtlinien/download) und dokumentieren Sie die Nutzung in einem Anhang gemäß den Vorgaben der [Eigenständigkeits- und KI-Erklärung][ipw-declaration].
+
+Wenn Sie mir ein Exposé oder einen Entwurf schicken, müssen Sie den Text vorher nicht mit KI sprachlich überarbeiten. Eine Lücke in der Argumentation oder ein holprig formulierter Absatz zeigt mir oft, wo ich Sie unterstützen kann.
+
+**Eine einfache Faustregel.** Sie sollten mir im Gespräch auch ohne KI jedes Argument, jede methodische Entscheidung und jeden empirischen Befund Ihrer Arbeit erklären und begründen können.
+
+---
+
 ## Formatierung von Haus-, BA- und MA-Arbeiten
 
 - **Deckblatt:** Titel der Arbeit, Kursname, Semester, Ihr Name, Matrikelnummer, Fachbereich/Institut, E-Mail-Adresse.
@@ -68,7 +103,9 @@ Interessiert an einer Betreuung Ihrer BA- oder MA-Arbeit?
 - **Zitation & Fußnoten:** Alle nicht selbst entwickelten Argumente/Ideen belegen, idealerweise nach Chicago-Stil. Ich empfehle einen Literaturmanager wie Zotero (siehe unten).
 - **Literaturverzeichnis:** Am Ende alle im Text zitierten Quellen alphabetisch aufführen. Nicht zitierte Arbeiten bitte weglassen.
 - **Anhänge:** Anhänge (falls nötig) zählen nicht zur Textlänge; klar beschriften (Anhang A, B, …).
-- **Eigenständigkeitserklärung:** Kurze Erklärung (auf dem Deckblatt oder am Ende), dass die Arbeit selbstständig verfasst wurde und nur die angegebenen Quellen genutzt wurden.
+- **Eigenständigkeits- und KI-Erklärung.** Fügen Sie Ihrer Arbeit die ausgefüllte [Erklärung des IPW][ipw-declaration] bei. Falls Sie KI genutzt haben, führen Sie die verwendeten Tools in einem gesonderten Anhang auf und beschreiben Sie, wie, zu welchem Zweck und in welchen Abschnitten Sie sie eingesetzt haben.
+
+[ipw-declaration]: https://backend.ipw.uni-heidelberg.de/de/dokumente/eigenstaendigkeits-und-ki-erklaerung/download
 
 ---
 
